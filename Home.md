@@ -1,6 +1,11 @@
 # Welcome to the Saxe lab guide!
 
 
+This wiki or guide provides some additional details about the lab that we don't have on our lab site, https://saxelab.mit.edu . 
+
+We use Github wikis because it is a great way to maintain lab documentation -- this is just a copy of some pages from our private lab repository, which has much more information accessible to lab members. 
+
+
 ## In this guide you can learn about... 
 
 
