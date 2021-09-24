@@ -1,7 +1,7 @@
-# Welcome to the Saxe lab wiki!
+# Welcome to the Saxe lab guide!
 
 
-## In this wiki you can learn about... 
+## In this guide you can learn about... 
 
 
 ### [How to Join the Lab](https://github.com/saxelab-mit/lab/wiki/How-to-Join-the-Lab)
