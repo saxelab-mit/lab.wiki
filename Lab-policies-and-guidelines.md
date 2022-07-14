@@ -56,11 +56,9 @@ Please see the ["Roles & expectations" page for information](https://github.mit.
 </details>
 
 <details>
-  <summary>Remote Work</summary> 
+  <summary>Working in the lab vs. remotely</summary> 
 
-1.  Lots of that these days! 
-
-2.  When we are able to be back in lab, it's nice for people to be in lab regularly, to allow serendipitous interactions, which enhance both scientific and personal lives. Remember those? So, Rebecca prefers that everyone spend substantial time working in the lab, but the details are up to the individual (see above). 
+It's nice for people to be in lab regularly, to allow serendipitous interactions, which enhance both scientific and personal lives. So, Rebecca prefers that everyone spend substantial time working in the lab, but the details are up to the individual (see above). 
 
 </details>
 
@@ -178,7 +176,7 @@ The lab managers offer technical and administrative support to all lab members. 
 <details>
   <summary>Talking to people in the lab</summary>
 
-1. Before the pandemic we were a very chatty and interactive lab. We are working to create new means of informal interaction that work remotely, like our new tradition of weekly random dyad lunches.
+1. Before the pandemic we were a very chatty and interactive lab. We are working to restart these norms and also maintain newer means of informal interaction, like our new tradition of weekly random dyad lunches.
 
 2. In general, people in the lab are generous with their expertise and happy to help one another.
 
@@ -210,6 +208,23 @@ The lab managers offer technical and administrative support to all lab members. 
 </details>
 
 <details>
+<summary>Checking in daily on Slack</summary>
+
+All full-time lab members should check in daily on Slack (in the #checkin channel), with the exceptions of weekends, vacations, sick days, or other personal or professional emergencies or exceptions. UROPs are requested to check in on days when they are working on Saxelab projects. The content of Slack check-ins is flexible. Each person can choose how they want to check in, each day. Options include:
+- report one or more goals for the day, including to be used for personal accountability 
+- report on one or more activities done that day
+- report on moods, attitudes, emotional states, including self-care efforts
+- report a specific development in a project, like experiment designed, stimulus constructed, data collected, first analysis conducted
+- ask for help with something
+- describe an obstacle to progress on a project in Saxelab or elsewhere
+- report a personal event or project (something you cooked; a extra curricular event; anything)
+- report an observation or reflection 
+
+The main purpose of check ins is to create opportunities for serendipitous professional and personal interactions between lab members, and thus help build stronger, equitable, and inclusive social and intellectual ties in the lab. Slack checkins create a low-effort context to initiate serendipitous connections. Some people prefer not to check in, for various reasons. If you have concerns or issues with this practice, you are welcome to speak directly with Rebecca. 
+
+</details>
+
+<details>
   <summary>Emailing Rebecca</summary>
 
 1. If you need something (letter of recommendation, comments on a draft manuscript, help with a task, etc) please email Rebecca and ask for it. If it has a deadline please feel free to send a reminder, or multiple reminders, as the deadline approaches. If you are feeling nervous or upset about not receiving a reply, please email and nudge, rather than suffering in silence. Rebecca is well-intended but can get overwhelmed, and is grateful for the help keeping track. She tends to feel enthusiastic and grateful when people email her to ask for what they need. 
@@ -230,17 +245,19 @@ The lab managers offer technical and administrative support to all lab members. 
 <details>
   <summary>Details</summary>
 
-1. All lab managers, graduate students and postdocs, are expected to attend all lab meetings (with obvious exceptions if you are sick, travelling, on vacation, etc).  UROPs are invited and encouraged to attend. Other interested visitors (e.g. students in other labs, alumni) are also welcome to attend. It's fine to invite visitors to attend lab meeting; if you do, it's also nice to introduce them, so people know who is in the room.
+1. All lab managers, graduate students and postdocs, are expected to attend all lab meetings (with obvious exceptions if you are sick, traveling, on vacation, etc).  UROPs are invited and encouraged to attend. Other interested visitors (e.g. students in other labs, alumni) are also welcome to attend. It's fine to invite visitors to attend lab meeting; if you do, it's also nice to introduce them, so people know who is in the room.
 
-2. Lab meetings are 1.5 hours long, once a week on (currently, but variable) **Wednesdays at 11:30am, in room 46-4021**.
+2. Lab meetings are 1.5 hours long, once a week on (currently, but variable) **Mondays 1:30pm-3pm ET, in room 46-5165**.
 
-3. The first half-hour is reserved for check-in/within-lab presentations
+3. A few lab meetings per semester are devoted to "check-ins," i.e., short lab member presentations. 
 
-4. The other 2 hours will usually feature a speaker and involve discussion; suggestions for speakers can be made on the slack channel. 
+4. Other lab meetings usually feature a speaker and involve discussion; suggestions for speakers can be made on the slack channel. 
 
-5. The last week of the month, the whole meeting is reserved for in-lab discussions / presentations / journal clubs / other topics. Suggestions for topics can be made on slack. 
+5. If you come to lab meetings prepared to participate (whether that means reading the relevant paper or doing some related external research), you'll naturally get the most out of the presentations
 
-6. If you come to lab meetings prepared to participate (whether that means reading the relevant paper or doing some related external research), you'll naturally get the most out of the presentations
+6. Our lab meeting general values: 
+* There is no "required background" or universal "common ground" here. So explain everything.
+* Ask clarifying/dumb questions. 
 
 </details>
 
@@ -363,6 +380,7 @@ Rebecca generally prefers to be very involved, when she is an author. She likes 
 <details>
   <summary>What the lab pays for</summary>
 
+NOTE: Please use the Saxelab travel card to pay for any expenses related to travel, not the ProCard! See [here](https://vpf.mit.edu/new-policies-for-travel-card-and-procurement-card-now-effect#:~:text=The%20Travel%20Card%20is%20provided,used%20to%20charge%20personal%20expenses.) for more details. 
 1. The lab pays for each person to attend one conference where they will be presenting work from the lab, per year. This covers travel, hotel, and conference registration. Usually the lab manager helps with reimbursement and expense reporting after getting receipts from attendees.
 
 2. Many years, the lab has chosen a "lab conference" where we try to organize as many people as possible to submit to the same conference. When we do this, the lab pays for travel, lodging, and conference registration at this conference, in addition to the "one a year" rule described above. 
