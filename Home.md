@@ -8,9 +8,12 @@ We use Github wikis because it is a great way to maintain lab documentation -- t
 
 ## In this guide you can learn about... 
 
+### [Our lab's Diversity Statement + working list of resources](https://github.com/saxelab-mit/lab/wiki/Diversity-In-Science)
 
 ### [How to Join the Lab](https://github.com/saxelab-mit/lab/wiki/How-to-Join-the-Lab)
 
+### [Roles and Expectations in the Lab](https://github.com/saxelab-mit/lab/wiki/Lab-Roles-and-Expectations)
+
 ### [Lab Policies and Guidelines](https://github.com/saxelab-mit/lab/wiki/Lab-policies-and-guidelines)
 
-### [Roles and Expectations in the Lab](https://github.com/saxelab-mit/lab/wiki/Lab-Roles-and-Expectations)
+### [Lab Policies on Open Science](https://github.com/saxelab-mit/lab/wiki/Open-Science-Policies)
