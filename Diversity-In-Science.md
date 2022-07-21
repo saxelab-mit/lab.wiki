@@ -22,6 +22,19 @@ We commit to making participation in our research, and the results of our resear
 
 This list of commitments is not complete or exhaustive and is open to continual revision and reconsideration. We are a work in progress. 
 
+# Diversity in our lab meetings 
+
+We asked outside speakers who presented in our lab between 2019-2021 to complete an optional survey about their demographics. We aim to be inclusive in our invitations to speak, and this survey helped us see how we've been doing. Over these two years, based on the 36 responses we received... 
+
+  - Our speakers identified as: Asian (n=6, 16.7%), Black or African-American (n=2, 5.6%), white (n=27, 75%), and Middle Eastern (n=1, 2.8%) 
+  
+  - Our speakers were: 5.6% of Hispanic, Latinx, or Spanish origin (Cuban, Puerto Rican) 
+
+  - Our speakers identified gender as: woman/'female' (n=21, 58.3%), man/'male' (n=14, 38.9%), and gender-variant/non-conforming (n=1, 2.8%). 
+  - Note, our question was multiple choice with options including 'female', 'male', and 'transgender female' / 'transgender male' (as well as gender-variant, prefer not to answer, or a write-in box); no respondents identified as transgender female/male. We also recognize, however, that the terms male/female are confusing or misleading to use in the context of gender. We aim to be better in the way we ask about gender identity in any future questionnaires 
+ 
+  - 20 of 36 respondents also wrote-in various other personal qualities that represent their diverse, individual identities (e.g., religion, national origin, visible or invisible disabilities, neurodiversity, socioeconomic status, age, political views, family status, sexual orientation, etc) 
+ 
 
 # Resources regarding diversity and inclusiveness in science: 
 
