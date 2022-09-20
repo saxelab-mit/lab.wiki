@@ -47,3 +47,5 @@ We asked outside speakers who presented in our lab between 2019-2021 to complete
 [Understanding Citation Bias and other steps/info on diversity](https://complexsystemsupenn.com/diversity-1)
 
 [improving diverse recruitment in psychological research](https://www.frontiersin.org/articles/10.3389/fpsyg.2015.00523/full) 
+
+[_Nature_'s collection of articles on diversity in research](https://www.nature.com/collections/qsgnpdtgbr/)
