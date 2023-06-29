@@ -2,15 +2,23 @@
 
 # Packages and software
 
-We use singularity containers for all processes in the lab pipeline. We are currently working on making our containers accessible publicly, but for now here is a list of software versions we use:   * Singularity: 3.4.1
+We use singularity containers for all processes in the lab pipeline. We are currently working on making our containers accessible publicly, but for now here is a list of software versions we use:   
+
+* Singularity: 3.4.1 
+  * Docker image version of singularity available [here](https://quay.io/repository/singularity/singularity)
 
 We also use FSL for group level analyses: 
 * FSL (for randomise, cluster): 5.0.9
+  * Docker image available [here](https://hub.docker.com/layers/brainlife/fsl/5.0.9/images/sha256-fbd262c385e9de22aa58bf7b6311cbd5cd96c7b4eaff151f879191e869bf224e?context=explore)
 
 software below used within Singularity containers:
 * heudiconv: 0.9.0 (data analyzed before summer 2022: 0.5.4.dev1)
-* fmriprep: 21.0.1 (data analyzed before summer 2022: v1.2.6)
+  * singularity image from Docker [here](https://hub.docker.com/layers/nipy/heudiconv/0.9.0/images/sha256-42a4ab94a4af122e1031648f28dbc40a05b8b6cd6e720c7e94e539e93a519636?context=explore)
+* fmriprep: 22.0.2 (data analyzed before summer 2022: v1.2.6)
+  * singularity image from Docker [here](https://hub.docker.com/layers/nipreps/fmriprep/22.0.2/images/sha256-0fc089c95ff044640cb7e818b73620ecd33762f402f304433eddb632ff951d92?context=explore)
 * nipy/nipype: 1.5.1
+  * singularity image from Docker (closest match) [here](https://hub.docker.com/layers/nipype/nipype/py36/images/sha256-1216c6324e6dafdec79d118009af3a6d2d18bb5fb0dc48f439fdb3ff80d828b2?context=explore)
+
 * conda:
   * 4.5.12 (heudiconv; fmriprep)
   * 4.8.4 (nipype; univariate/multivariate ROI analyses)

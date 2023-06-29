@@ -19,7 +19,7 @@ Our lab manual is an important resource for information about lab norms, practic
 
   * [On diversity in science](https://github.mit.edu/Saxelab/lab/wiki/Diversity-In-Science)
 
-  * [Open science policies](https://github.mit.edu/Saxelab/lab/wiki/Open-Science-Policies)
+  * [Open science and project management policies](https://github.mit.edu/Saxelab/lab/wiki/Comprehensive-Project-Management-and-Open-Science-Guide)
 
   * [Data storage & analysis guidelines](https://github.mit.edu/Saxelab/lab/wiki/Data-Storage-and-Analysis-(policies-and-guidelines))
 

@@ -5,6 +5,8 @@ Roles & Expectations 
 
 Find an up-to-date list of people in the lab here: <https://saxelab.mit.edu/people>
 
+For an overview of the lab member + project history in the lab, see [our project history wiki.](https://github.mit.edu/Saxelab/lab/wiki/Saxelab-Project-History)
+
 
 1.  ### Principal Investigator
 
@@ -54,6 +56,29 @@ Find an up-to-date list of people in the lab here: <https://saxelab.mit.edu/peop
 
 - Post-docs typically split their time and research effort between projects (i) that they began in graduate school and are still wrapping up, (ii) that are directly funded by the SaxeLab and deeply in collaboration with Rebecca, and (iii) that are the post-doc's independent research directions, to establish the foundation of their independent future research. The right balance of these three depends on the post-doc, their project, their career stage, etc. It is a good idea to communicate explicitly and proactively with Rebecca about this balancing act.
 
+4.  ### UROPs
+
+-  UROPs are MIT and Wellesley undergraduate students conducting research for credit or pay. We do not have unpaid volunteers working in the lab, because this creates an asymmetric advantage for people who can afford to work unpaid. 
+
+-  Pay for UROPs is mostly from the MIT UROP office, but sometimes from lab resources or grants, and sometimes from other programs like the BCS MSRP program. 
+
+-  Typically we do not pay UROPs in their first semester in the lab, though we can make exceptions for cases of financial need, when working for credit would cause a significant burden
+
+-  UROPs generally assist a graduate student or post-doc with research tasks like designing and creating stimuli, collecting data, coding and analysing data. These are skills that a UROP can and will learn on the job, prior experience is not expected.
+-  UROP mentors are encouraged to add fun and intellectually stimulating components -- like reading and discussing relevant papers, etc. Some years, when we have a large UROP cohort, we have had an organized meeting especially for UROPs. 
+- UROPS are welcome and encouraged to come to lab meeting and participate. 
+-  UROPs who have stayed in the lab for more than two semesters are encouraged to develop a project on which they have more intellectual ownership.
+
+
+5.  ### Post-bacs
+
+-  BCS has a 2-year post-bac program. 
+
+-  Post bac students take classes and conduct research. 
+
+-  Typically post-bacs in Saxelab work under close supervision and mentorship of a graduate student or post-doc on a collaborative project.
+
+
 4.  ### PhD Students
 
 -  Students doing a PhD in the SaxeLab are all admitted through the BCS PhD program. 
@@ -76,7 +101,7 @@ Find an up-to-date list of people in the lab here: <https://saxelab.mit.edu/peop
 
 - Graduate students can be co-mentored with other faculty at MIT or elsewhere. The arrangements for co-mentored students are variable: some work on one project and get input from both PIs, while others work on two parallel projects. Funding arrangements for co-mentored students are arranged between the two PIs and the department, as described above.
 
-5.  ### Rotating Grad Students
+6.  ### Rotating Grad Students
 
 -  First year students in the BCS PhD program may rotate in our lab for 4-8 weeks. If you are interested in rotating in the lab, please email Rebecca to begin a conversation. 
 
@@ -91,24 +116,3 @@ Find an up-to-date list of people in the lab here: <https://saxelab.mit.edu/peop
 -  Students interested in rotating in the lab are welcome to attend lab meeting before their rotation starts (and to continue attending lab meeting after their rotation ends). 
 
 -  After the rotation period is complete, students who want to join the lab for their thesis work, either exclusively or co-mentored by another PI, should email or talk to Rebecca about the possibility.
-
-6.  ### Post-bacs
-
--  BCS has a 2-year post-bac program. 
-
--  Post bac students take classes and conduct research. 
-
--  Typically post-bacs in Saxelab work under close supervision and mentorship of a graduate student or post-doc on a collaborative project.
-
-7.  ### UROPs
-
--  UROPs are MIT and Wellesley undergraduate students conducting research for credit or pay. We do not have unpaid volunteers working in the lab, because this creates an asymmetric advantage for people who can afford to work unpaid. 
-
--  Pay for UROPs is mostly from the MIT UROP office, but sometimes from lab resources or grants, and sometimes from other programs like the BCS MSRP program. 
-
--  Typically we do not pay UROPs in their first semester in the lab, though we can make exceptions for cases of financial need, when working for credit would cause a significant burden
-
--  UROPs generally assist a graduate student or post-doc with research tasks like designing and creating stimuli, collecting data, coding and analysing data. These are skills that a UROP can and will learn on the job, prior experience is not expected.
--  UROP mentors are encouraged to add fun and intellectually stimulating components -- like reading and discussing relevant papers, etc. Some years, when we have a large UROP cohort, we have had an organized meeting especially for UROPs. 
-- UROPS are welcome and encouraged to come to lab meeting and participate. 
--  UROPs who have stayed in the lab for more than two semesters are encouraged to develop a project on which they have more intellectual ownership.
