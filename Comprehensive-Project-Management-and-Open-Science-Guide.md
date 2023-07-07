@@ -59,10 +59,10 @@ If an individual's code would be more generally useful, other individuals can ma
 
 1. We aim to share as much as possible of the data we collect so other scientists can use our data to (i) check our conclusions,  (ii) test their own ideas, and (iii) aggregate our data with other sources. 
 2. Ideally we always share the processed data that are sufficient to generate the figures in our papers; when possible we also share raw data. 
-3. A complete walkthrough of data sharing at the Saxe lab can be found in our [data sharing wiki page](https://github.com/saxelab-mit/lab/wiki/Data-Sharing)
-4. Raw fMRI data are anonymized and shared on OpenNeuro
-5. Analyzed fMRI data and all fNIRS data  are shared on OSF
-6. Baby video data are/will hopefully be shared on Databrary
+3. A complete walkthrough of data sharing at the Saxe lab can be found in our [data sharing wiki page](https://github.com/saxelab-mit/lab/wiki/Data-Sharing).
+4. Raw fMRI data are anonymized and shared on OpenNeuro.
+5. Analyzed fMRI data and all fNIRS data  are shared on OSF.
+6. Baby video data are/will hopefully be shared on Databrary.
 
 **See the data sharing wiki:** 
 https://github.com/saxelab-mit/lab/wiki/Data-Sharing
