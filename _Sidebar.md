@@ -23,4 +23,4 @@
 
 [Good coding practices](https://github.com/saxelab-mit/lab/wiki/Good-Coding-Practices)
 
-[fMRI data analysis pipeline](https://github.com/saxelab-mit/lab/wiki/Shareable-fMRI-pipeline-description)
+[fMRI data analysis pipeline](https://github.com/saxelab-mit/lab/wiki/Saxelab-standard-fMRI-pipeline)
