@@ -3,7 +3,7 @@ How to Join the Lab
 
 ### UROPs/Research Assistants/Research Associates
 
-1.  We sometimes list available UROPs at the UROP office, but students can also contact Rebecca or lab managers to ask if there is a position available. 
+1.  We sometimes list available UROPs at the UROP office, but students can also contact Dr. Saxe or lab managers to ask if there is a position available. 
 
 2.  Typically we ask UROPs to work for credit for their first semester in the lab, while they are mostly being trained. Many of our long-term UROPs are funded by either the UROP office or our grants. UROPs who stay in the lab more than two semesters often get to play significant roles in research projects, and some have earned authorship on published papers.
 
@@ -13,7 +13,7 @@ How to Join the Lab
 
 1.  Potential graduate students should apply through the BCS graduate program application. We also accept post-bac students (a two year program prior to PhD applications) through the [Post-baccalaureate Research Scholars Program in Brain and Cognitive Sciences](https://bcs.mit.edu/academic-program/post-baccalaureate-research-scholars-program-brain-and-cognitive-sciences). 
 
-2.  I am not planning to accept new graduate students in the 2022-2023 cycle. 
+2. 2023-2024 cycle information will be updated shortly. 
 
 3.  Applicants do not need to email Rebecca directly before applying to the BCS program. Also, Rebecca is not available to meet one-on-one with applicants, outside of the BCS interview process. However, people who are specifically interested in Saxe Lab should say so (and why) in their application essays.
 
@@ -27,8 +27,6 @@ How to Join the Lab
 
 1.  Potential post-docs can write directly to Rebecca (<saxe@mit.edu>), describing their training and interests.
 
-2.  I am not recruiting any new people to the lab in 2021-2022. 
+2.  We are currently not recruiting new post-docs.
 
-3.  For post-docs interested in starting in 2022 or 2023, I am open to ideas for new lines of work that are aligned with my current interests (see list of current interests and our recent papers on our [website](https://saxelab.mit.edu/)) and could be supported by external funding; at a minimum, if you send me concrete ideas, I will give feedback
-
-4.  Consider this list of questions when considering joining: <https://docs.google.com/document/d/1-scRtCNiaLFgDN3gqydRr9dqjS9MUYv8SEF-E6h6ImE/edit>
+3.  Consider this list of questions when considering joining: <https://docs.google.com/document/d/1-scRtCNiaLFgDN3gqydRr9dqjS9MUYv8SEF-E6h6ImE/edit>
