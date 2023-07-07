@@ -38,12 +38,12 @@ At the beginning of new projects, members should review the lab's Open Science P
 ### Creating OSF projects: 
 
 See the OSF wiki: 
-https://github.mit.edu/Saxelab/lab/wiki/OSF-templates-and-guidelines 
+https://github.com/saxelab-mit/lab/wiki/OSF-templates-and-guidelines
 
 ### Pre-registrations 
 
 1. We aspire to pre-register ALL of our confirmatory research hypotheses. 
-2. Note that we also do plenty of exploratory research and analyses, which are thus not pre-registered. See the [OSF wiki](https://github.mit.edu/Saxelab/lab/wiki/OSF-templates-and-guidelines) for links to preregistration templates. 
+2. Note that we also do plenty of exploratory research and analyses, which are thus not pre-registered. See the [OSF wiki](https://github.com/saxelab-mit/lab/wiki/OSF-templates-and-guidelines) for links to preregistration templates. 
 
 ### Keeping good code
 
