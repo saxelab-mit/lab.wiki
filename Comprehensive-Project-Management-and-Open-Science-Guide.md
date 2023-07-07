@@ -1,7 +1,7 @@
 
 This page describes the Saxelab expectations for standard project management and open science guidelines. 
 
-## MINIMUM STANDARDS: 
+## MINIMUM STANDARDS
 
 [Minimum standards for project management](https://github.com/saxelab-mit/lab/wiki/Data-Sharing).
 
