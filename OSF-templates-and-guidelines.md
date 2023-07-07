@@ -1,5 +1,3 @@
-# OSF
-
 ## Overview
 
 OSF is a platform that enables collaboration and Open Science. Sharing materials on OSF ensures a reproducible analysis pipeline and gives other researchers the tools to do similar research. Here is a [link](https://osf.io/cwg9e/) to a Saxelab member's OSF project. [Here's](https://osf.io/kyu3f/) another Saxelab member's project.
