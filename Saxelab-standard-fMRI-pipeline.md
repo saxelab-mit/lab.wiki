@@ -1,4 +1,3 @@
-# Saxe lab standard fMRI pipeline: 
 
 # Packages and software
 
