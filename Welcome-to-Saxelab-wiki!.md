@@ -1,7 +1,5 @@
-# Welcome to the lab wiki!
 
-
-## About this Wiki
+### About this Wiki
 This wiki is intended to provide information for the general public, including students, researchers, and visitors. If you are already a member of this lab, you should check out the [internal lab wiki](https://github.mit.edu/Saxelab/lab/wiki) for more information. For new members, please refer to [New Member Checklist](https://github.mit.edu/Saxelab/lab/wiki/New-member-checklist). 
 
 All main wiki pages are listed under the "Pages" tab under the panel on the right. 
