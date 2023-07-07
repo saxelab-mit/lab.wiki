@@ -3,7 +3,7 @@ How to Join the Lab
 
 ### UROPs/Research Assistants/Research Associates
 
-1.  We sometimes list available UROPs at the UROP office, but students can also contact Rebecca (<saxe@mit.edu>) or lab managers to ask if there is a position available. 
+1.  We sometimes list available UROPs at the UROP office, but students can also contact Rebecca or lab managers to ask if there is a position available. 
 
 2.  Typically we ask UROPs to work for credit for their first semester in the lab, while they are mostly being trained. Many of our long-term UROPs are funded by either the UROP office or our grants. UROPs who stay in the lab more than two semesters often get to play significant roles in research projects, and some have earned authorship on published papers.
 
