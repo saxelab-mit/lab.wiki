@@ -13,7 +13,7 @@ How to Join the Lab
 
 1.  Potential graduate students should apply through the BCS graduate program application. We also accept post-bac students (a two year program prior to PhD applications) through the [Post-baccalaureate Research Scholars Program in Brain and Cognitive Sciences](https://bcs.mit.edu/academic-program/post-baccalaureate-research-scholars-program-brain-and-cognitive-sciences). 
 
-2. 2023-2024 cycle information will be updated shortly. 
+2. Rebecca will not be taking graduate students in the 2023-2024 cycle. 
 
 3.  Applicants do not need to email Rebecca directly before applying to the BCS program. Also, Rebecca is not available to meet one-on-one with applicants, outside of the BCS interview process. However, people who are specifically interested in Saxe Lab should say so (and why) in their application essays.
 
