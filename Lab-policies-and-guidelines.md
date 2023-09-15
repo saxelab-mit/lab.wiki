@@ -197,13 +197,11 @@ The lab managers offer technical and administrative support to all lab members. 
 
 4. When Rebecca has meetings in her office, at your meeting time you should come to the office door, and make yourself visible. Rebecca is terrible at tracking time, and uses the arrival of the next person to let her know that the time to switch has come. Don't politely sit quietly and invisibly around the corner, or she might never stop talking! If the meeting is personal or private, the door will be closed. 
 
-5. At the moment, Rebecca is using an online calendar for people to schedule advising meetings on Monday and Thursday: [https://saxespringadvising.youcanbook.me/](https://saxespringadvising.youcanbook.me/) You can book 20, 40 or 60 minutes. The current recommendation is to aim for 2 - 3 hours of 1:1 meetings per month. 
+5. Similar to 3 above. If you arrive on the zoom while the prior meeting is ending, please just stay. Rebecca will wrap up, and you can say hi to each other as one comes and the other goes. It's nice to see each other as a community this way. 
 
-6. Similar to 3 above. If you arrive on the zoom while the prior meeting is ending, please just stay. Rebecca will wrap up, and you can say hi to each other as one comes and the other goes. It's nice to see each other as a community this way. 
+6. Please share with Rebecca a summary after the meeting, especially if there are any deadlines we agreed on, or any tasks that Rebecca agreed to do. One way to do this is to keep your notes in one continuous google doc, which includes summaries of every meeting, and key info, like new data or experimental designs. This allows us to look back over previous meetings and notes. 
 
-7. Please share with Rebecca a summary after the meeting, especially if there are any deadlines we agreed on, or any tasks that Rebecca agreed to do. One way to do this is to keep your notes in one continuous google doc, which includes summaries of every meeting, and key info, like new data or experimental designs. This allows us to look back over previous meetings and notes. 
-
-8. Always make sure to book a meeting with Rebecca before big events, like Quals or thesis committee meetings, the first time you are giving a new talk, grant deadlines, etc. 
+7. Always make sure to book a meeting with Rebecca before big events, like Quals or thesis committee meetings, the first time you are giving a new talk, grant deadlines, etc. 
 
 </details>
 
@@ -247,7 +245,7 @@ The main purpose of check ins is to create opportunities for serendipitous profe
 
 1. All lab managers, graduate students and postdocs, are expected to attend all lab meetings (with obvious exceptions if you are sick, traveling, on vacation, etc).  UROPs are invited and encouraged to attend. Other interested visitors (e.g. students in other labs, alumni) are also welcome to attend. It's fine to invite visitors to attend lab meeting; if you do, it's also nice to introduce them, so people know who is in the room.
 
-2. Lab meetings are 1.5 hours long, once a week on (currently, but variable) **Mondays 1:30pm-3pm ET, in room 46-5165**.
+2. Lab meetings are currently Mondays 12-2 PM, with locations to be announced each week.
 
 3. A few lab meetings per semester are devoted to "check-ins," i.e., short lab member presentations. 
 
